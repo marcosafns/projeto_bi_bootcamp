@@ -1,0 +1,102 @@
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+/* Três colunas: nome | barra | valor */
+.linha {
+  display: grid;
+  grid-template-columns: minmax(70px, 9.5rem) minmax(0, 1fr) 9rem;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 6px;
+  border-radius: 3px;
+  transition: background-color 0.15s;
+}
+
+.linha:hover {
+  background: var(--faixa);
+}
+
+.nome {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.trilho {
+  height: 16px;
+}
+
+/* A barra é um flex: cada parte cresce na proporção das suas horas,
+   com 2px de espaço entre elas. Ao abrir, ela cresce da esquerda;
+   ao mudar o filtro, a largura muda devagar (transition). */
+.barra {
+  display: flex;
+  gap: 2px;
+  height: 100%;
+  transform-origin: left;
+  animation: crescer 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  transition: width 0.4s ease;
+}
+
+.parte {
+  flex: 1 1 0;
+  min-width: 2px;
+  height: 100%;
+}
+
+/* Só a ponta da barra é arredondada; a base fica reta */
+.parte:last-child {
+  border-radius: 0 2px 2px 0;
+}
+
+.serie1 {
+  background: var(--serie-1);
+}
+
+.serie2 {
+  background: var(--serie-2);
+}
+
+/* Horas e o texto pequeno lado a lado, alinhados à direita */
+.valor {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 6px;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums; /* números alinhados na coluna */
+  white-space: nowrap;
+}
+
+.secundario {
+  font-size: 11px;
+  color: var(--texto-fraco);
+}
+
+.vazio {
+  padding: 12px 0;
+  color: var(--texto-fraco);
+}
+
+/* Celular: o valor vai para duas linhas para sobrar espaço para a barra */
+@media (max-width: 760px) {
+  .linha {
+    grid-template-columns: minmax(70px, 8rem) minmax(0, 1fr) 5.8rem;
+  }
+
+  .valor {
+    display: grid;
+    justify-content: end;
+    text-align: right;
+  }
+}
+
+@keyframes crescer {
+  from {
+    transform: scaleX(0);
+  }
+}

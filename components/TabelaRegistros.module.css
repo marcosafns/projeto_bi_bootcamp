@@ -1,0 +1,87 @@
+.rolagem {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  animation: aparecer 0.4s ease-out both;
+}
+
+.tabela {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+
+/* Cabeçalho preso no topo enquanto a tabela rola */
+.tabela th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 7px 8px;
+  font-size: 11px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--texto-fraco);
+  white-space: nowrap;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borda);
+}
+
+.tabela td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.tabela tbody tr {
+  transition: background-color 0.15s;
+}
+
+.tabela tbody tr:hover {
+  background: var(--faixa);
+}
+
+.tabela .numero {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.data {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quadradinho laranja + texto, ligando ao "Delegável" dos gráficos */
+.delegavel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.delegavel::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--serie-2);
+}
+
+.fraco {
+  color: var(--texto-fraco);
+}
+
+.vazio {
+  padding: 12px 0;
+  color: var(--texto-fraco);
+}
+
+/* No celular a tabela não fica dentro de uma tela fixa: limita a altura */
+@media (max-width: 760px) {
+  .rolagem {
+    max-height: 70vh;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
