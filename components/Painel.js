@@ -7,7 +7,6 @@ import {
   resumir,
   valoresUnicos,
 } from "@/lib/calculos";
-import { USANDO_DADOS_FICTICIOS } from "@/lib/config";
 import { dataCompleta } from "@/lib/datas";
 import Filtros from "./Filtros";
 import VisaoGeral from "./paginas/VisaoGeral";
@@ -74,7 +73,7 @@ export default function Painel({ registros }) {
           </h1>
           <span className={styles.etiqueta}>
             {dataCompleta(opcoes.inicio)} – {dataCompleta(opcoes.fim)}
-            {USANDO_DADOS_FICTICIOS ? " · dados fictícios" : " · dados anonimizados"}
+            {" · dados anonimizados"}
           </span>
         </header>
 
