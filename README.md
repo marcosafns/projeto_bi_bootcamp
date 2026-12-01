@@ -90,7 +90,8 @@ de 07/09 a 13/11/2026), gerados por `npm run dados:ficticios`.
 Para usar a base anonimizada:
 
 1. Substitua `data/registros.json` mantendo os campos abaixo.
-2. Em `lib/config.js`, mude `USANDO_DADOS_FICTICIOS` para `false`.
+2. Em `lib/config.js`, mude `USANDO_DADOS_FICTICIOS` para `false`. A etiqueta
+   do cabeçalho passa de "dados fictícios" para "dados anonimizados".
 
 Filtros, clientes, pessoas e meses saem dos próprios dados; não precisa mudar
 mais nada no código.

@@ -74,7 +74,7 @@ export default function Painel({ registros }) {
           </h1>
           <span className={styles.etiqueta}>
             {dataCompleta(opcoes.inicio)} – {dataCompleta(opcoes.fim)}
-            {USANDO_DADOS_FICTICIOS && " · dados fictícios"}
+            {USANDO_DADOS_FICTICIOS ? " · dados fictícios" : " · dados anonimizados"}
           </span>
         </header>
 
