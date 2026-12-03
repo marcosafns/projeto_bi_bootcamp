@@ -85,7 +85,7 @@ dentro dele. As cores ficam todas em `app/globals.css`.
 ## Dados
 
 `data/registros.json` hoje tem **dados fictícios** (459 apontamentos de 2 sócios,
-de 07/09 a 13/11/2026), gerados por `npm run dados:ficticios`.
+de 07/09 a 13/11/2026), gerados por `npm run gerar-dados.mjs`.
 
 Para usar a base anonimizada, substitua `data/registros.json` mantendo os
 campos abaixo. Filtros, clientes, pessoas e meses saem dos próprios dados;
