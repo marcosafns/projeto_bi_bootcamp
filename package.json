@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "dados:ficticios": "node scripts/gerar-dados-ficticios.mjs"
+    "dados:ficticios": "node scripts/gerar-dados.mjs"
   },
   "dependencies": {
     "chart.js": "^4.6.1",

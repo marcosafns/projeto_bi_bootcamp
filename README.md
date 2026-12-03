@@ -76,7 +76,7 @@ pediu menos movimento no sistema.
 ├── data/
 │   └── registros.json     apontamentos de horas (hoje: fictícios)
 └── scripts/
-    └── gerar-dados-ficticios.mjs
+    └── gerar-dados.mjs
 ```
 
 Cada componente tem um `.module.css` com o mesmo nome: as classes só valem
